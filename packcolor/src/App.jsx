@@ -1063,7 +1063,7 @@ const SubmissionCard = ({ data, onLike, onComment }) => {
             </button>
           </form>
         </div>
-      )}
+      )}git push -u origin main
     </div>
   );
 };
